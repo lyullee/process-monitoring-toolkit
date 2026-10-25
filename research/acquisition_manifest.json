@@ -1,0 +1,249 @@
+{
+  "schema": "process-monitoring.acquisition.v1",
+  "datasets": [
+    {
+      "id": "hydraulic",
+      "uci_id": 447,
+      "source": "https://archive.ics.uci.edu/dataset/447/condition+monitoring+of+hydraulic+systems",
+      "download_url": "https://archive.ics.uci.edu/static/public/447/condition+monitoring+of+hydraulic+systems.zip",
+      "doi": "10.24432/C5CW21",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "label_kind": "cycle_condition",
+      "redistribute_raw_in_code_release": false,
+      "retrieved_at_utc": "2026-10-25T07:53:48.393226+00:00",
+      "bytes": 76601704,
+      "sha256": "24128aad2ee45eea7e6b63ebbd9992cdf25d0483a2cebefbfc13bc69079af1f2",
+      "members": [
+        {
+          "name": "CE.txt",
+          "bytes": 911516
+        },
+        {
+          "name": "CP.txt",
+          "bytes": 779343
+        },
+        {
+          "name": "description.txt",
+          "bytes": 4044
+        },
+        {
+          "name": "EPS1.txt",
+          "bytes": 87411594
+        },
+        {
+          "name": "FS1.txt",
+          "bytes": 7581926
+        },
+        {
+          "name": "FS2.txt",
+          "bytes": 8271923
+        },
+        {
+          "name": "profile.txt",
+          "bytes": 31196
+        },
+        {
+          "name": "PS1.txt",
+          "bytes": 91391892
+        },
+        {
+          "name": "PS2.txt",
+          "bytes": 82373611
+        },
+        {
+          "name": "PS3.txt",
+          "bytes": 69916801
+        },
+        {
+          "name": "PS4.txt",
+          "bytes": 46698180
+        },
+        {
+          "name": "PS5.txt",
+          "bytes": 77776429
+        },
+        {
+          "name": "PS6.txt",
+          "bytes": 77875407
+        },
+        {
+          "name": "SE.txt",
+          "bytes": 824838
+        },
+        {
+          "name": "TS1.txt",
+          "bytes": 904586
+        },
+        {
+          "name": "TS2.txt",
+          "bytes": 910594
+        },
+        {
+          "name": "TS3.txt",
+          "bytes": 908805
+        },
+        {
+          "name": "TS4.txt",
+          "bytes": 910127
+        },
+        {
+          "name": "VS1.txt",
+          "bytes": 778499
+        },
+        {
+          "name": "documentation.txt",
+          "bytes": 4719
+        }
+      ],
+      "metadata_sha256": "7c9ddaacebd5be9ad26cdecc49a4a1161408be213a1a25c0a61ca108f84f750e",
+      "status": "downloaded_verified"
+    },
+    {
+      "id": "metropt3",
+      "uci_id": 791,
+      "source": "https://archive.ics.uci.edu/dataset/791/metropt+3+dataset",
+      "download_url": "https://archive.ics.uci.edu/static/public/791/metropt+3+dataset.zip",
+      "doi": "10.24432/C5VW3R",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "label_kind": "reported_event_intervals",
+      "redistribute_raw_in_code_release": false,
+      "retrieved_at_utc": "2026-10-25T07:53:48.394966+00:00",
+      "bytes": 218381995,
+      "sha256": "aab991a970e58210de853bb8078ce0e63abb4d9412fdc5c79792dae3d8e1721a",
+      "members": [
+        {
+          "name": "Data Description_Metro.pdf",
+          "bytes": 81208
+        },
+        {
+          "name": "MetroPT3(AirCompressor).csv",
+          "bytes": 218300507
+        }
+      ],
+      "metadata_sha256": "82b91c5ac61d01dadb53299d9be559f748c7e22904a6e4c08e313627d57e50b1",
+      "status": "downloaded_verified"
+    },
+    {
+      "id": "gas_turbine",
+      "uci_id": 551,
+      "source": "https://archive.ics.uci.edu/dataset/551/gas+turbine+co+and+nox+emission+data+set",
+      "download_url": "https://archive.ics.uci.edu/static/public/551/gas+turbine+co+and+nox+emission+data+set.zip",
+      "doi": "10.24432/C5WC95",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "label_kind": "no_fault_labels",
+      "redistribute_raw_in_code_release": false,
+      "retrieved_at_utc": "2026-10-25T07:53:48.394966+00:00",
+      "bytes": 1090294,
+      "sha256": "55fdb1acc25f05bd9c77aac285c424e9154ffb0dbf1bbadb56b69a1142231295",
+      "members": [
+        {
+          "name": "gt_2011.csv",
+          "bytes": 562921
+        },
+        {
+          "name": "gt_2012.csv",
+          "bytes": 577617
+        },
+        {
+          "name": "gt_2013.csv",
+          "bytes": 540334
+        },
+        {
+          "name": "gt_2014.csv",
+          "bytes": 541009
+        },
+        {
+          "name": "gt_2015.csv",
+          "bytes": 556928
+        }
+      ],
+      "metadata_sha256": "55b057fa924c48ed3205ab74c43f94f6a4169a93b9a687d477d4af82baf11cdb",
+      "status": "downloaded_verified"
+    },
+    {
+      "id": "water_treatment",
+      "uci_id": 106,
+      "source": "https://archive.ics.uci.edu/dataset/106/water+treatment+plant",
+      "download_url": "https://archive.ics.uci.edu/static/public/106/water+treatment+plant.zip",
+      "doi": "10.24432/C5FS4C",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "label_kind": "operating_class",
+      "redistribute_raw_in_code_release": false,
+      "retrieved_at_utc": "2026-10-25T07:53:51.752806+00:00",
+      "bytes": 39385,
+      "sha256": "44e8cc2b294ce8d2d2c7c6a9bbb33dde463591c47add23f85e83ae67a94a0f31",
+      "members": [
+        {
+          "name": "Index",
+          "bytes": 138
+        },
+        {
+          "name": "water-treatment.data",
+          "bytes": 92549
+        },
+        {
+          "name": "water-treatment.names",
+          "bytes": 12262
+        }
+      ],
+      "metadata_sha256": "80a90f903645ccaa88b7771ae16803594df8ea881a93eb63887dadc7d2c92644",
+      "status": "downloaded_verified"
+    },
+    {
+      "id": "ai4i",
+      "uci_id": 601,
+      "source": "https://archive.ics.uci.edu/dataset/601/ai4i+2020+predictive+maintenance+dataset",
+      "download_url": "https://archive.ics.uci.edu/static/public/601/ai4i+2020+predictive+maintenance+dataset.zip",
+      "doi": "10.24432/C5HS5C",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "label_kind": "synthetic_faults",
+      "redistribute_raw_in_code_release": false,
+      "retrieved_at_utc": "2026-10-25T07:53:53.830046+00:00",
+      "bytes": 522170,
+      "sha256": "f601f14294bcf190f9d720676b7f0aea46a26cde9ab8ebc7b4f8174d9d26b252",
+      "members": [
+        {
+          "name": "ai4i2020.csv",
+          "bytes": 522048
+        }
+      ],
+      "metadata_sha256": "6f4ebc54f8aa6830ebd02b4ac25c37692083914e82458dfd639739b5ad1462a2",
+      "status": "downloaded_verified"
+    },
+    {
+      "id": "secom",
+      "uci_id": 179,
+      "source": "https://archive.ics.uci.edu/dataset/179/secom",
+      "download_url": "https://archive.ics.uci.edu/static/public/179/secom.zip",
+      "doi": "10.24432/C54305",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "label_kind": "manufacturing_pass_fail",
+      "redistribute_raw_in_code_release": false,
+      "retrieved_at_utc": "2026-10-25T07:53:56.804010+00:00",
+      "bytes": 1964989,
+      "sha256": "eea568baf3c2229096d7d294cf0b096b5502bd96d92c0b80a65b84714059be8e",
+      "members": [
+        {
+          "name": "secom.data",
+          "bytes": 5389983
+        },
+        {
+          "name": "secom.names",
+          "bytes": 4223
+        },
+        {
+          "name": "secom_labels.data",
+          "bytes": 40638
+        }
+      ],
+      "metadata_sha256": "ccec4a87675506b9815ebd967e0dc5df99ce5c5676b36174f62cdd1071dcf54d",
+      "status": "downloaded_verified"
+    }
+  ]
+}

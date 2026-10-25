@@ -1,0 +1,509 @@
+{
+  "schema": "process-monitoring.registry.v1",
+  "detectors": [
+    {
+      "name": "bounds",
+      "family": "engineering",
+      "training": "none",
+      "extra": null,
+      "temporal": false
+    },
+    {
+      "name": "fuzzy_rules",
+      "family": "engineering",
+      "training": "none",
+      "extra": null,
+      "temporal": false
+    },
+    {
+      "name": "robust_z",
+      "family": "statistics",
+      "training": "normal",
+      "extra": null,
+      "temporal": false
+    },
+    {
+      "name": "zscore",
+      "family": "statistics",
+      "training": "normal",
+      "extra": null,
+      "temporal": false
+    },
+    {
+      "name": "ewma",
+      "family": "statistics",
+      "training": "normal",
+      "extra": null,
+      "temporal": false
+    },
+    {
+      "name": "cusum",
+      "family": "statistics",
+      "training": "normal",
+      "extra": null,
+      "temporal": false
+    },
+    {
+      "name": "gaussian",
+      "family": "statistics",
+      "training": "normal",
+      "extra": null,
+      "temporal": false
+    },
+    {
+      "name": "seasonal",
+      "family": "statistics",
+      "training": "normal",
+      "extra": null,
+      "temporal": false
+    },
+    {
+      "name": "distribution_tail",
+      "family": "statistics",
+      "training": "normal",
+      "extra": null,
+      "temporal": false
+    },
+    {
+      "name": "pca",
+      "family": "classical",
+      "training": "normal",
+      "extra": null,
+      "temporal": false
+    },
+    {
+      "name": "fuzzy_cmeans",
+      "family": "classical",
+      "training": "normal",
+      "extra": null,
+      "temporal": false
+    },
+    {
+      "name": "kmedoids",
+      "family": "classical",
+      "training": "normal",
+      "extra": null,
+      "temporal": false
+    },
+    {
+      "name": "isolation_forest",
+      "family": "classical",
+      "training": "normal",
+      "extra": null,
+      "temporal": false
+    },
+    {
+      "name": "one_class_svm",
+      "family": "classical",
+      "training": "normal",
+      "extra": null,
+      "temporal": false
+    },
+    {
+      "name": "lof",
+      "family": "classical",
+      "training": "normal",
+      "extra": null,
+      "temporal": false
+    },
+    {
+      "name": "knn_distance",
+      "family": "classical",
+      "training": "normal",
+      "extra": null,
+      "temporal": false
+    },
+    {
+      "name": "kmeans",
+      "family": "classical",
+      "training": "normal",
+      "extra": null,
+      "temporal": false
+    },
+    {
+      "name": "gmm",
+      "family": "classical",
+      "training": "normal",
+      "extra": null,
+      "temporal": false
+    },
+    {
+      "name": "ard",
+      "family": "classical",
+      "training": "normal",
+      "extra": null,
+      "temporal": false
+    },
+    {
+      "name": "bayesian_ridge",
+      "family": "classical",
+      "training": "normal",
+      "extra": null,
+      "temporal": false
+    },
+    {
+      "name": "ridge_residual",
+      "family": "classical",
+      "training": "normal",
+      "extra": null,
+      "temporal": false
+    },
+    {
+      "name": "genetic_kmeans",
+      "family": "classical",
+      "training": "normal",
+      "extra": null,
+      "temporal": false
+    },
+    {
+      "name": "genetic_fuzzy_cmeans",
+      "family": "classical",
+      "training": "normal",
+      "extra": null,
+      "temporal": false
+    },
+    {
+      "name": "incremental_pca",
+      "family": "incremental",
+      "training": "normal",
+      "extra": null,
+      "temporal": false
+    },
+    {
+      "name": "sgd_one_class_svm",
+      "family": "incremental",
+      "training": "normal",
+      "extra": null,
+      "temporal": false
+    },
+    {
+      "name": "random_forest",
+      "family": "classification",
+      "training": "labeled",
+      "extra": null,
+      "temporal": false
+    },
+    {
+      "name": "extra_trees",
+      "family": "classification",
+      "training": "labeled",
+      "extra": null,
+      "temporal": false
+    },
+    {
+      "name": "decision_tree",
+      "family": "classification",
+      "training": "labeled",
+      "extra": null,
+      "temporal": false
+    },
+    {
+      "name": "svc",
+      "family": "classification",
+      "training": "labeled",
+      "extra": null,
+      "temporal": false
+    },
+    {
+      "name": "knn_classifier",
+      "family": "classification",
+      "training": "labeled",
+      "extra": null,
+      "temporal": false
+    },
+    {
+      "name": "mlp_classifier",
+      "family": "classification",
+      "training": "labeled",
+      "extra": null,
+      "temporal": false
+    },
+    {
+      "name": "hist_gradient_boosting",
+      "family": "classification",
+      "training": "labeled",
+      "extra": null,
+      "temporal": false
+    },
+    {
+      "name": "ecod",
+      "family": "modern_library",
+      "training": "normal",
+      "extra": "pyod",
+      "temporal": false
+    },
+    {
+      "name": "copod",
+      "family": "modern_library",
+      "training": "normal",
+      "extra": "pyod",
+      "temporal": false
+    },
+    {
+      "name": "hbos",
+      "family": "modern_library",
+      "training": "normal",
+      "extra": "pyod",
+      "temporal": false
+    },
+    {
+      "name": "abod",
+      "family": "modern_library",
+      "training": "normal",
+      "extra": "pyod",
+      "temporal": false
+    },
+    {
+      "name": "loda",
+      "family": "modern_library",
+      "training": "normal",
+      "extra": "pyod",
+      "temporal": false
+    },
+    {
+      "name": "sod",
+      "family": "modern_library",
+      "training": "normal",
+      "extra": "pyod",
+      "temporal": false
+    },
+    {
+      "name": "sos",
+      "family": "modern_library",
+      "training": "normal",
+      "extra": "pyod",
+      "temporal": false
+    },
+    {
+      "name": "loci",
+      "family": "modern_library",
+      "training": "normal",
+      "extra": "pyod",
+      "temporal": false
+    },
+    {
+      "name": "cblof",
+      "family": "modern_library",
+      "training": "normal",
+      "extra": "pyod",
+      "temporal": false
+    },
+    {
+      "name": "feature_bagging",
+      "family": "modern_library",
+      "training": "normal",
+      "extra": "pyod",
+      "temporal": false
+    },
+    {
+      "name": "pca_pyod",
+      "family": "modern_library",
+      "training": "normal",
+      "extra": "pyod",
+      "temporal": false
+    },
+    {
+      "name": "rod",
+      "family": "modern_library",
+      "training": "normal",
+      "extra": "pyod",
+      "temporal": false
+    },
+    {
+      "name": "inne",
+      "family": "modern_library",
+      "training": "normal",
+      "extra": "pyod",
+      "temporal": false
+    },
+    {
+      "name": "arima",
+      "family": "forecasting",
+      "training": "normal",
+      "extra": "statistics",
+      "temporal": false
+    },
+    {
+      "name": "lag_ridge",
+      "family": "forecasting",
+      "training": "normal",
+      "extra": null,
+      "temporal": true
+    },
+    {
+      "name": "lag_ard",
+      "family": "forecasting",
+      "training": "normal",
+      "extra": null,
+      "temporal": true
+    },
+    {
+      "name": "lag_bayesian_ridge",
+      "family": "forecasting",
+      "training": "normal",
+      "extra": null,
+      "temporal": true
+    },
+    {
+      "name": "autoencoder",
+      "family": "neural",
+      "training": "normal",
+      "extra": "deep",
+      "temporal": false
+    },
+    {
+      "name": "sparse_autoencoder",
+      "family": "neural",
+      "training": "normal",
+      "extra": "deep",
+      "temporal": false
+    },
+    {
+      "name": "denoising_autoencoder",
+      "family": "neural",
+      "training": "normal",
+      "extra": "deep",
+      "temporal": false
+    },
+    {
+      "name": "vae",
+      "family": "neural",
+      "training": "normal",
+      "extra": "deep",
+      "temporal": false
+    },
+    {
+      "name": "gan",
+      "family": "neural",
+      "training": "normal",
+      "extra": "deep",
+      "temporal": false
+    },
+    {
+      "name": "diffusion",
+      "family": "neural",
+      "training": "normal",
+      "extra": "deep",
+      "temporal": false
+    },
+    {
+      "name": "rnn",
+      "family": "temporal_neural",
+      "training": "normal",
+      "extra": "deep",
+      "temporal": true
+    },
+    {
+      "name": "lstm",
+      "family": "temporal_neural",
+      "training": "normal",
+      "extra": "deep",
+      "temporal": true
+    },
+    {
+      "name": "gru",
+      "family": "temporal_neural",
+      "training": "normal",
+      "extra": "deep",
+      "temporal": true
+    },
+    {
+      "name": "cnn",
+      "family": "temporal_neural",
+      "training": "normal",
+      "extra": "deep",
+      "temporal": true
+    },
+    {
+      "name": "tcn",
+      "family": "temporal_neural",
+      "training": "normal",
+      "extra": "deep",
+      "temporal": true
+    },
+    {
+      "name": "transformer",
+      "family": "temporal_neural",
+      "training": "normal",
+      "extra": "deep",
+      "temporal": true
+    },
+    {
+      "name": "cnn_lstm",
+      "family": "temporal_neural",
+      "training": "normal",
+      "extra": "deep",
+      "temporal": true
+    },
+    {
+      "name": "lstm_autoencoder",
+      "family": "temporal_neural",
+      "training": "normal",
+      "extra": "deep",
+      "temporal": true
+    },
+    {
+      "name": "graph_conv",
+      "family": "temporal_neural",
+      "training": "normal",
+      "extra": "deep",
+      "temporal": true
+    },
+    {
+      "name": "graph_attention",
+      "family": "temporal_neural",
+      "training": "normal",
+      "extra": "deep",
+      "temporal": true
+    },
+    {
+      "name": "graphsage",
+      "family": "temporal_neural",
+      "training": "normal",
+      "extra": "deep",
+      "temporal": true
+    },
+    {
+      "name": "conv_lstm",
+      "family": "temporal_neural",
+      "training": "normal",
+      "extra": "deep",
+      "temporal": true
+    },
+    {
+      "name": "matrix_profile",
+      "family": "subsequence",
+      "training": "normal",
+      "extra": "matrix-profile",
+      "temporal": true
+    },
+    {
+      "name": "deep_graph_infomax",
+      "family": "temporal_neural",
+      "training": "normal",
+      "extra": "deep",
+      "temporal": true
+    },
+    {
+      "name": "resnet",
+      "family": "temporal_neural",
+      "training": "normal",
+      "extra": "deep",
+      "temporal": true
+    },
+    {
+      "name": "dynamic_pca",
+      "family": "subspace_temporal",
+      "training": "normal",
+      "extra": null,
+      "temporal": true
+    },
+    {
+      "name": "xgboost",
+      "family": "classification",
+      "training": "labeled",
+      "extra": "boosting",
+      "temporal": false
+    }
+  ]
+}

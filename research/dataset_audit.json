@@ -1,0 +1,154 @@
+{
+  "schema": "process-monitoring.dataset-audit.v1",
+  "datasets": [
+    {
+      "id": "hydraulic",
+      "rows": 2205,
+      "features": 56,
+      "missing_values": 0,
+      "complete_rows": 2205,
+      "constant_observed_columns": 2,
+      "labels": {
+        "0": 21,
+        "1": 2184
+      },
+      "metadata": {
+        "dataset": "hydraulic",
+        "time_basis": "experiment_index_scaled_by_60_s_not_verified_wall_clock",
+        "label_resolution": "whole_cycle",
+        "target": "all",
+        "stable_only": false,
+        "virtual_channels_excluded": true,
+        "normal_cycles": 21
+      },
+      "status": "loaded"
+    },
+    {
+      "id": "metropt3",
+      "rows": 1516948,
+      "features": 15,
+      "missing_values": 0,
+      "complete_rows": 1516948,
+      "constant_observed_columns": 0,
+      "labels": {
+        "0": 1486994,
+        "1": 29954
+      },
+      "metadata": {
+        "dataset": "metropt3",
+        "source_timezone": "unspecified",
+        "first_timestamp": "2020-02-01 00:00:00",
+        "last_timestamp": "2020-09-01 03:59:50",
+        "sampling_interval_median_s": 10.0,
+        "stride": 1,
+        "label_resolution": "maintenance_report_interval",
+        "outside_report_intervals": "not_reported_fault_not_proven_normal",
+        "reported_events": [
+          [
+            "2020-04-18 00:00:00",
+            "2020-04-18 23:59:00"
+          ],
+          [
+            "2020-05-29 23:30:00",
+            "2020-05-30 06:00:00"
+          ],
+          [
+            "2020-06-05 10:00:00",
+            "2020-06-07 14:30:00"
+          ],
+          [
+            "2020-07-15 14:30:00",
+            "2020-07-15 19:00:00"
+          ]
+        ]
+      },
+      "status": "loaded"
+    },
+    {
+      "id": "gas_turbine",
+      "rows": 36733,
+      "features": 11,
+      "missing_values": 0,
+      "complete_rows": 36733,
+      "constant_observed_columns": 0,
+      "labels": null,
+      "metadata": {
+        "dataset": "gas_turbine",
+        "label_resolution": "none",
+        "time_basis": "ordered_hourly_records_gaps_unknown",
+        "years": [
+          2011,
+          2012,
+          2013,
+          2014,
+          2015
+        ],
+        "unit_ambiguity": "CDP reported unit/value scale requires review before thermodynamic use"
+      },
+      "status": "loaded"
+    },
+    {
+      "id": "water_treatment",
+      "rows": 527,
+      "features": 38,
+      "missing_values": 591,
+      "complete_rows": 380,
+      "constant_observed_columns": 0,
+      "labels": null,
+      "metadata": {
+        "dataset": "water_treatment",
+        "label_resolution": "none_in_distributed_rows",
+        "missing_values": "preserved",
+        "sampling": "daily_with_gaps"
+      },
+      "status": "loaded"
+    },
+    {
+      "id": "ai4i",
+      "rows": 10000,
+      "features": 5,
+      "missing_values": 0,
+      "complete_rows": 10000,
+      "constant_observed_columns": 0,
+      "labels": {
+        "0": 9661,
+        "1": 339
+      },
+      "metadata": {
+        "dataset": "ai4i",
+        "origin": "synthetic",
+        "time_basis": "record_index_not_physical_elapsed_time",
+        "feature_exclusions": [
+          "UDI",
+          "Product ID",
+          "Machine failure",
+          "TWF",
+          "HDF",
+          "PWF",
+          "OSF",
+          "RNF"
+        ]
+      },
+      "status": "loaded"
+    },
+    {
+      "id": "secom",
+      "rows": 1567,
+      "features": 590,
+      "missing_values": 41951,
+      "complete_rows": 0,
+      "constant_observed_columns": 116,
+      "labels": {
+        "0": 1463,
+        "1": 104
+      },
+      "metadata": {
+        "dataset": "secom",
+        "time_basis": "manufactured_item_chronological_rank",
+        "missing_values": "preserved",
+        "original_timestamps_nonunique": true
+      },
+      "status": "loaded"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+include README.md LICENSE THIRD_PARTY_NOTICES.md requirements-validated.txt
+include .gitignore .gitattributes
+recursive-include docs *.md *.svg
+recursive-include scripts *.py
+recursive-include examples *.py *.json
+recursive-include tests *.py
+recursive-include research *.json *.xml *.md *.txt *.csv
+exclude research/release_audit.json
+recursive-include third_party_licenses *.txt
+recursive-include .github *.yml *.yaml
+prune data
+prune artifacts
+prune .venv
+prune dist
+prune build
+global-exclude *.pdf *.docx *.xlsx *.pkl *.pickle *.joblib *.pt *.pth *.onnx *.npy *.npz
+global-exclude __pycache__ *.py[cod]

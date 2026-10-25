@@ -1,0 +1,1417 @@
+{
+  "schema": "process-monitoring.benchmark.v1",
+  "seed": 20261025,
+  "exploratory": true,
+  "source_fingerprint": {
+    "schema": "process-monitoring.source-fingerprint.v1",
+    "sha256": "dfc6539473a0ca6fea21610eecd8bcf6b81dc01b4cb1bd79bc7a63e8365b1ec5",
+    "files": {
+      "src/process_monitoring/__init__.py": "69c25a0a8ead77689b71de5356e1591887c76b18411de5c912d45f8bed5516c7",
+      "src/process_monitoring/adapters.py": "ce94b1216a9ffacb8b7e1ff86d4e4c418bdeab9f9e2b05cf724865fd28c51217",
+      "src/process_monitoring/cli.py": "47254ef45875681c1f88f5f1d3f58fc2ba578293709ae7260b01eb26480145f2",
+      "src/process_monitoring/config.py": "1ef16f27150c62009c8889d85badc336ca01bd0ea02909541743894c25e3ed9c",
+      "src/process_monitoring/contracts.py": "4f8dfbf4fc6c09b9397d9b40de88307ae4ca13312ae687b5ca530e36c842c0b8",
+      "src/process_monitoring/datasets.py": "4ec224c688beaa0ab701f3c2539072fa87b67fcc42eec9bbdceabd94114dc5b5",
+      "src/process_monitoring/detectors/__init__.py": "e04494dedcdd53db324537c3d7b4b7a5b0681226756000b0c3a5bcbfbf3eb26e",
+      "src/process_monitoring/detectors/base.py": "ce52e4904b0a1b48c01a2835c112debb0140263871ef0522e3ce6dcfa8ec0f47",
+      "src/process_monitoring/detectors/classical.py": "4ff3a3217cb20daf06ee1bd2fcb01cd4c1fd0a62b424caa9411486c1e83fa56e",
+      "src/process_monitoring/detectors/diffusion.py": "319a311f6beeeb24d4bac72ad83e0981cb6a1f445e4ff686ee62a4266a08af62",
+      "src/process_monitoring/detectors/dynamic_pca.py": "3e77163ee882533a2dcb244e9c940a05b616632c5c7d57824002c5b70d2e97a7",
+      "src/process_monitoring/detectors/ensemble.py": "5eecebe7eb1f8fae067de5cb4db9d8cd2d5d702dc5a81447151de0701f08d6d8",
+      "src/process_monitoring/detectors/graph_infomax.py": "d3674a12d5071a276553b8ec1be83c3bd10f4ed3c8c936464f2bf1f7eaf44b13",
+      "src/process_monitoring/detectors/neural.py": "007f3a7645c48aef9f7325576dd6123fb8257ada4c5039c7905626fce1749b0a",
+      "src/process_monitoring/detectors/online.py": "f8283e37aee2eeb58abebfd75eb1bedde522ee44874e3d6c4f2cba4a4caa4d07",
+      "src/process_monitoring/detectors/statistical.py": "0be2bf4fc9e2d9c0194ccca432e3acb29ee2012dcd7973052a7212d82bc77b1f",
+      "src/process_monitoring/detectors/temporal.py": "0a1d9c4491299fb00dbf637c7722b73cf3748df323598e75a5c96e0e7b0a6ea1",
+      "src/process_monitoring/evaluation.py": "53de249438ebf94380f57c80128ff829a2bd7e329abd44a1e4258cca2af0d9c2",
+      "src/process_monitoring/events.py": "9b65722ab6436a50892a1526dcabf55ab293aa7b38c97cb573e9640fba576b8d",
+      "src/process_monitoring/features.py": "65d9c33aa69c4b2bb8832103ed7d68b3faa9eea6160b797195fc2cf0c729316e",
+      "src/process_monitoring/multimodal.py": "57d07b91ef7cb2d75f35126de823e27f70f7f4df55c2461cf13bd04de04c3c60",
+      "src/process_monitoring/pipeline.py": "1c5ede5d3833730e05e3b645cc32ba13116fc2c1f9b9671e6522b6b3c73bce1e",
+      "src/process_monitoring/preprocessing.py": "dd9c99c3fd3089c6edef43162a8f27e7fa1365a41e4cdff01d186fae29f4e06c",
+      "src/process_monitoring/provenance.py": "fd6e01c383c21d0fa9dafedd07fb65d76f6e79fafa4fc98aea3c1ad4241c8dfe",
+      "src/process_monitoring/quality.py": "124c70df5ae6006cc1f55f340594c00afa794b83249568b22f73d75cfbfb0f6b",
+      "src/process_monitoring/registry.py": "418e6bf914ff1bbf1a0c6c3e385ddf4dd9918fca5ffd02dc1e92372fa59dc38a",
+      "src/process_monitoring/streaming.py": "ef25bb17299320b2cb942f95061e0d1361e1c623b787e527341b3adc63610f48",
+      "src/process_monitoring/thermo.py": "8fb1e22a27650bfb62b64dc84a9bfdf3dd9b0655053696c4658226cca158dc67"
+    }
+  },
+  "environment": {
+    "python_version": "3.12.14",
+    "python_implementation": "CPython",
+    "system": "Windows",
+    "machine": "AMD64",
+    "packages": {
+      "process-monitoring-toolkit": "0.1.0",
+      "numpy": "2.5.4",
+      "scipy": "1.18.1",
+      "pandas": "3.1.0",
+      "scikit-learn": "1.9.1",
+      "CoolProp": "8.0.0",
+      "statsmodels": "0.15.0",
+      "pyod": "3.6.7",
+      "combo": "0.1.3",
+      "torch": "2.14.1+cpu",
+      "stumpy": "1.14.1",
+      "scikit-image": "0.26.0",
+      "pytest": "9.1.1",
+      "ruff": "0.17.2",
+      "pydantic": "2.14.1",
+      "xgboost": "3.4.1"
+    }
+  },
+  "benchmark_script_sha256": "3c275b563e2b7f2973c1b2ce320d464b2d005562e227d0766f1144360f7970cf",
+  "runs": [
+    {
+      "dataset": "hydraulic",
+      "detector": "robust_z",
+      "parameters": {},
+      "recipe": {
+        "partition_unit": "experiment",
+        "split": "stratified_independent_cycles_not_temporal_generalization",
+        "label_kind": "cycle_condition",
+        "limitation": "only 21 fully nominal cycles; 4-5 normal calibration/test cycles yield unstable tail estimates; fault prevalence is high"
+      },
+      "splits": {
+        "train": {
+          "rows": 1323,
+          "sha256": "3bbd91a4f70da3ca9e7d0387482b34bc3fa405647b076d826312a767a141ac55"
+        },
+        "calibration": {
+          "rows": 441,
+          "sha256": "9ae581f6111a076ffdb7792567140ebb92307812fe84a440763e87e300b9db02"
+        },
+        "test": {
+          "rows": 441,
+          "sha256": "0f801d781d8c35adb804a694572879b5764f9e2b70e428840dd77b6e726a4c93"
+        }
+      },
+      "effective_features": {
+        "window": 1,
+        "statistics": [
+          "last"
+        ],
+        "max_gap_s": null
+      },
+      "fitted_rows": 13,
+      "normal_calibration_rows": 4,
+      "metrics": {
+        "rows": 441,
+        "evaluated_rows": 441,
+        "abstention_fraction": 0.0,
+        "unknown_label_rows": 0,
+        "label_kind": "cycle_condition",
+        "point_adjustment": false,
+        "precision": 0.9972972972972973,
+        "recall": 0.8443935926773455,
+        "f1": 0.9144981412639405,
+        "confusion_matrix": [
+          [
+            3,
+            1
+          ],
+          [
+            68,
+            369
+          ]
+        ],
+        "normal_rows": 4,
+        "fault_rows": 437,
+        "roc_auc": 0.9116132723112128,
+        "average_precision": 0.9991358809835765,
+        "events": 437,
+        "detected_events": 369,
+        "event_recall": 0.8443935926773455,
+        "detection_delay_s_median": null,
+        "normal_exposure_hours": 0.0,
+        "false_alarm_events": 1,
+        "false_alarm_events_per_hour": null,
+        "interpretation": "Event boundaries inherit the declared cycle/report labels; they are not independently observed physical fault onsets."
+      },
+      "status": "executed",
+      "threshold": 145.914615959631,
+      "elapsed_s": 0.024091300001600757
+    },
+    {
+      "dataset": "hydraulic",
+      "detector": "pca",
+      "parameters": {},
+      "recipe": {
+        "partition_unit": "experiment",
+        "split": "stratified_independent_cycles_not_temporal_generalization",
+        "label_kind": "cycle_condition",
+        "limitation": "only 21 fully nominal cycles; 4-5 normal calibration/test cycles yield unstable tail estimates; fault prevalence is high"
+      },
+      "splits": {
+        "train": {
+          "rows": 1323,
+          "sha256": "3bbd91a4f70da3ca9e7d0387482b34bc3fa405647b076d826312a767a141ac55"
+        },
+        "calibration": {
+          "rows": 441,
+          "sha256": "9ae581f6111a076ffdb7792567140ebb92307812fe84a440763e87e300b9db02"
+        },
+        "test": {
+          "rows": 441,
+          "sha256": "0f801d781d8c35adb804a694572879b5764f9e2b70e428840dd77b6e726a4c93"
+        }
+      },
+      "effective_features": {
+        "window": 1,
+        "statistics": [
+          "last"
+        ],
+        "max_gap_s": null
+      },
+      "fitted_rows": 13,
+      "normal_calibration_rows": 4,
+      "metrics": {
+        "rows": 441,
+        "evaluated_rows": 441,
+        "abstention_fraction": 0.0,
+        "unknown_label_rows": 0,
+        "label_kind": "cycle_condition",
+        "point_adjustment": false,
+        "precision": 0.9954441913439636,
+        "recall": 1.0,
+        "f1": 0.997716894977169,
+        "confusion_matrix": [
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            437
+          ]
+        ],
+        "normal_rows": 4,
+        "fault_rows": 437,
+        "roc_auc": 0.9994279176201373,
+        "average_precision": 0.9999947755033802,
+        "events": 437,
+        "detected_events": 437,
+        "event_recall": 1.0,
+        "detection_delay_s_median": null,
+        "normal_exposure_hours": 0.0,
+        "false_alarm_events": 2,
+        "false_alarm_events_per_hour": null,
+        "interpretation": "Event boundaries inherit the declared cycle/report labels; they are not independently observed physical fault onsets."
+      },
+      "status": "executed",
+      "threshold": 5.566960896260368,
+      "elapsed_s": 0.16636509999807458
+    },
+    {
+      "dataset": "hydraulic",
+      "detector": "isolation_forest",
+      "parameters": {
+        "n_estimators": 100,
+        "random_state": 20261025
+      },
+      "recipe": {
+        "partition_unit": "experiment",
+        "split": "stratified_independent_cycles_not_temporal_generalization",
+        "label_kind": "cycle_condition",
+        "limitation": "only 21 fully nominal cycles; 4-5 normal calibration/test cycles yield unstable tail estimates; fault prevalence is high"
+      },
+      "splits": {
+        "train": {
+          "rows": 1323,
+          "sha256": "3bbd91a4f70da3ca9e7d0387482b34bc3fa405647b076d826312a767a141ac55"
+        },
+        "calibration": {
+          "rows": 441,
+          "sha256": "9ae581f6111a076ffdb7792567140ebb92307812fe84a440763e87e300b9db02"
+        },
+        "test": {
+          "rows": 441,
+          "sha256": "0f801d781d8c35adb804a694572879b5764f9e2b70e428840dd77b6e726a4c93"
+        }
+      },
+      "effective_features": {
+        "window": 1,
+        "statistics": [
+          "last"
+        ],
+        "max_gap_s": null
+      },
+      "fitted_rows": 13,
+      "normal_calibration_rows": 4,
+      "metrics": {
+        "rows": 441,
+        "evaluated_rows": 441,
+        "abstention_fraction": 0.0,
+        "unknown_label_rows": 0,
+        "label_kind": "cycle_condition",
+        "point_adjustment": false,
+        "precision": 0.9909297052154195,
+        "recall": 1.0,
+        "f1": 0.9954441913439636,
+        "confusion_matrix": [
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            437
+          ]
+        ],
+        "normal_rows": 4,
+        "fault_rows": 437,
+        "roc_auc": 0.9897025171624714,
+        "average_precision": 0.99990602752121,
+        "events": 437,
+        "detected_events": 437,
+        "event_recall": 1.0,
+        "detection_delay_s_median": null,
+        "normal_exposure_hours": 0.0,
+        "false_alarm_events": 4,
+        "false_alarm_events_per_hour": null,
+        "interpretation": "Event boundaries inherit the declared cycle/report labels; they are not independently observed physical fault onsets."
+      },
+      "status": "executed",
+      "threshold": 0.5057558645685484,
+      "elapsed_s": 0.658055100000638
+    },
+    {
+      "dataset": "hydraulic",
+      "detector": "hbos",
+      "parameters": {},
+      "recipe": {
+        "partition_unit": "experiment",
+        "split": "stratified_independent_cycles_not_temporal_generalization",
+        "label_kind": "cycle_condition",
+        "limitation": "only 21 fully nominal cycles; 4-5 normal calibration/test cycles yield unstable tail estimates; fault prevalence is high"
+      },
+      "splits": {
+        "train": {
+          "rows": 1323,
+          "sha256": "3bbd91a4f70da3ca9e7d0387482b34bc3fa405647b076d826312a767a141ac55"
+        },
+        "calibration": {
+          "rows": 441,
+          "sha256": "9ae581f6111a076ffdb7792567140ebb92307812fe84a440763e87e300b9db02"
+        },
+        "test": {
+          "rows": 441,
+          "sha256": "0f801d781d8c35adb804a694572879b5764f9e2b70e428840dd77b6e726a4c93"
+        }
+      },
+      "effective_features": {
+        "window": 1,
+        "statistics": [
+          "last"
+        ],
+        "max_gap_s": null
+      },
+      "fitted_rows": 13,
+      "normal_calibration_rows": 4,
+      "metrics": {
+        "rows": 441,
+        "evaluated_rows": 441,
+        "abstention_fraction": 0.0,
+        "unknown_label_rows": 0,
+        "label_kind": "cycle_condition",
+        "point_adjustment": false,
+        "precision": 0.9954441913439636,
+        "recall": 1.0,
+        "f1": 0.997716894977169,
+        "confusion_matrix": [
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            437
+          ]
+        ],
+        "normal_rows": 4,
+        "fault_rows": 437,
+        "roc_auc": 0.9513729977116705,
+        "average_precision": 0.9995069194285191,
+        "events": 437,
+        "detected_events": 437,
+        "event_recall": 1.0,
+        "detection_delay_s_median": null,
+        "normal_exposure_hours": 0.0,
+        "false_alarm_events": 2,
+        "false_alarm_events_per_hour": null,
+        "interpretation": "Event boundaries inherit the declared cycle/report labels; they are not independently observed physical fault onsets."
+      },
+      "status": "executed",
+      "threshold": 52.4295646199099,
+      "elapsed_s": 6.183856999999989
+    },
+    {
+      "dataset": "hydraulic",
+      "detector": "ecod",
+      "parameters": {},
+      "recipe": {
+        "partition_unit": "experiment",
+        "split": "stratified_independent_cycles_not_temporal_generalization",
+        "label_kind": "cycle_condition",
+        "limitation": "only 21 fully nominal cycles; 4-5 normal calibration/test cycles yield unstable tail estimates; fault prevalence is high"
+      },
+      "splits": {
+        "train": {
+          "rows": 1323,
+          "sha256": "3bbd91a4f70da3ca9e7d0387482b34bc3fa405647b076d826312a767a141ac55"
+        },
+        "calibration": {
+          "rows": 441,
+          "sha256": "9ae581f6111a076ffdb7792567140ebb92307812fe84a440763e87e300b9db02"
+        },
+        "test": {
+          "rows": 441,
+          "sha256": "0f801d781d8c35adb804a694572879b5764f9e2b70e428840dd77b6e726a4c93"
+        }
+      },
+      "effective_features": {
+        "window": 1,
+        "statistics": [
+          "last"
+        ],
+        "max_gap_s": null
+      },
+      "fitted_rows": 13,
+      "normal_calibration_rows": 4,
+      "metrics": {
+        "rows": 441,
+        "evaluated_rows": 441,
+        "abstention_fraction": 0.0,
+        "unknown_label_rows": 0,
+        "label_kind": "cycle_condition",
+        "point_adjustment": false,
+        "precision": 1.0,
+        "recall": 0.9130434782608695,
+        "f1": 0.9545454545454546,
+        "confusion_matrix": [
+          [
+            4,
+            0
+          ],
+          [
+            38,
+            399
+          ]
+        ],
+        "normal_rows": 4,
+        "fault_rows": 437,
+        "roc_auc": 0.9805491990846682,
+        "average_precision": 0.9998166320315119,
+        "events": 437,
+        "detected_events": 399,
+        "event_recall": 0.9130434782608695,
+        "detection_delay_s_median": null,
+        "normal_exposure_hours": 0.0,
+        "false_alarm_events": 0,
+        "false_alarm_events_per_hour": null,
+        "interpretation": "Event boundaries inherit the declared cycle/report labels; they are not independently observed physical fault onsets."
+      },
+      "status": "executed",
+      "threshold": 78.58137379030214,
+      "elapsed_s": 1.9287547000021732
+    },
+    {
+      "dataset": "hydraulic",
+      "detector": "copod",
+      "parameters": {},
+      "recipe": {
+        "partition_unit": "experiment",
+        "split": "stratified_independent_cycles_not_temporal_generalization",
+        "label_kind": "cycle_condition",
+        "limitation": "only 21 fully nominal cycles; 4-5 normal calibration/test cycles yield unstable tail estimates; fault prevalence is high"
+      },
+      "splits": {
+        "train": {
+          "rows": 1323,
+          "sha256": "3bbd91a4f70da3ca9e7d0387482b34bc3fa405647b076d826312a767a141ac55"
+        },
+        "calibration": {
+          "rows": 441,
+          "sha256": "9ae581f6111a076ffdb7792567140ebb92307812fe84a440763e87e300b9db02"
+        },
+        "test": {
+          "rows": 441,
+          "sha256": "0f801d781d8c35adb804a694572879b5764f9e2b70e428840dd77b6e726a4c93"
+        }
+      },
+      "effective_features": {
+        "window": 1,
+        "statistics": [
+          "last"
+        ],
+        "max_gap_s": null
+      },
+      "fitted_rows": 13,
+      "normal_calibration_rows": 4,
+      "metrics": {
+        "rows": 441,
+        "evaluated_rows": 441,
+        "abstention_fraction": 0.0,
+        "unknown_label_rows": 0,
+        "label_kind": "cycle_condition",
+        "point_adjustment": false,
+        "precision": 1.0,
+        "recall": 0.9748283752860412,
+        "f1": 0.9872537659327926,
+        "confusion_matrix": [
+          [
+            4,
+            0
+          ],
+          [
+            11,
+            426
+          ]
+        ],
+        "normal_rows": 4,
+        "fault_rows": 437,
+        "roc_auc": 1.0,
+        "average_precision": 0.9999999999999999,
+        "events": 437,
+        "detected_events": 426,
+        "event_recall": 0.9748283752860412,
+        "detection_delay_s_median": null,
+        "normal_exposure_hours": 0.0,
+        "false_alarm_events": 0,
+        "false_alarm_events_per_hour": null,
+        "interpretation": "Event boundaries inherit the declared cycle/report labels; they are not independently observed physical fault onsets."
+      },
+      "status": "executed",
+      "threshold": 61.5119748952244,
+      "elapsed_s": 0.883810799998173
+    },
+    {
+      "dataset": "hydraulic",
+      "detector": "random_forest",
+      "parameters": {
+        "random_state": 20261025
+      },
+      "recipe": {
+        "partition_unit": "experiment",
+        "split": "stratified_independent_cycles_not_temporal_generalization",
+        "label_kind": "cycle_condition",
+        "limitation": "only 21 fully nominal cycles; 4-5 normal calibration/test cycles yield unstable tail estimates; fault prevalence is high"
+      },
+      "splits": {
+        "train": {
+          "rows": 1323,
+          "sha256": "3bbd91a4f70da3ca9e7d0387482b34bc3fa405647b076d826312a767a141ac55"
+        },
+        "calibration": {
+          "rows": 441,
+          "sha256": "9ae581f6111a076ffdb7792567140ebb92307812fe84a440763e87e300b9db02"
+        },
+        "test": {
+          "rows": 441,
+          "sha256": "0f801d781d8c35adb804a694572879b5764f9e2b70e428840dd77b6e726a4c93"
+        }
+      },
+      "effective_features": {
+        "window": 1,
+        "statistics": [
+          "last"
+        ],
+        "max_gap_s": null
+      },
+      "fitted_rows": 1323,
+      "normal_calibration_rows": 4,
+      "metrics": {
+        "rows": 441,
+        "evaluated_rows": 441,
+        "abstention_fraction": 0.0,
+        "unknown_label_rows": 0,
+        "label_kind": "cycle_condition",
+        "point_adjustment": false,
+        "precision": 0.9954441913439636,
+        "recall": 1.0,
+        "f1": 0.997716894977169,
+        "confusion_matrix": [
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            437
+          ]
+        ],
+        "normal_rows": 4,
+        "fault_rows": 437,
+        "roc_auc": 1.0,
+        "average_precision": 1.0,
+        "events": 437,
+        "detected_events": 437,
+        "event_recall": 1.0,
+        "detection_delay_s_median": null,
+        "normal_exposure_hours": 0.0,
+        "false_alarm_events": 2,
+        "false_alarm_events_per_hour": null,
+        "interpretation": "Event boundaries inherit the declared cycle/report labels; they are not independently observed physical fault onsets."
+      },
+      "status": "executed",
+      "threshold": 0.18999999999999995,
+      "elapsed_s": 0.30857779999860213
+    },
+    {
+      "dataset": "hydraulic",
+      "detector": "xgboost",
+      "parameters": {
+        "random_state": 20261025
+      },
+      "recipe": {
+        "partition_unit": "experiment",
+        "split": "stratified_independent_cycles_not_temporal_generalization",
+        "label_kind": "cycle_condition",
+        "limitation": "only 21 fully nominal cycles; 4-5 normal calibration/test cycles yield unstable tail estimates; fault prevalence is high"
+      },
+      "splits": {
+        "train": {
+          "rows": 1323,
+          "sha256": "3bbd91a4f70da3ca9e7d0387482b34bc3fa405647b076d826312a767a141ac55"
+        },
+        "calibration": {
+          "rows": 441,
+          "sha256": "9ae581f6111a076ffdb7792567140ebb92307812fe84a440763e87e300b9db02"
+        },
+        "test": {
+          "rows": 441,
+          "sha256": "0f801d781d8c35adb804a694572879b5764f9e2b70e428840dd77b6e726a4c93"
+        }
+      },
+      "effective_features": {
+        "window": 1,
+        "statistics": [
+          "last"
+        ],
+        "max_gap_s": null
+      },
+      "fitted_rows": 1323,
+      "normal_calibration_rows": 4,
+      "metrics": {
+        "rows": 441,
+        "evaluated_rows": 441,
+        "abstention_fraction": 0.0,
+        "unknown_label_rows": 0,
+        "label_kind": "cycle_condition",
+        "point_adjustment": false,
+        "precision": 0.9954441913439636,
+        "recall": 1.0,
+        "f1": 0.997716894977169,
+        "confusion_matrix": [
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            437
+          ]
+        ],
+        "normal_rows": 4,
+        "fault_rows": 437,
+        "roc_auc": 0.9988558352402745,
+        "average_precision": 0.9999895748085674,
+        "events": 437,
+        "detected_events": 437,
+        "event_recall": 1.0,
+        "detection_delay_s_median": null,
+        "normal_exposure_hours": 0.0,
+        "false_alarm_events": 2,
+        "false_alarm_events_per_hour": null,
+        "interpretation": "Event boundaries inherit the declared cycle/report labels; they are not independently observed physical fault onsets."
+      },
+      "status": "executed",
+      "threshold": 0.46716809272766113,
+      "elapsed_s": 0.3007141000016418
+    },
+    {
+      "dataset": "ai4i",
+      "detector": "robust_z",
+      "parameters": {},
+      "recipe": {
+        "partition_unit": "record",
+        "split": "ordered_record_60_20_20",
+        "label_kind": "synthetic_record",
+        "limitation": "synthetic data; record order is not physical elapsed time"
+      },
+      "splits": {
+        "train": {
+          "rows": 6000,
+          "sha256": "04a844947952dc3a24ad8ef518159b15939c234c3a6ef843577ca7bf1fee28e6"
+        },
+        "calibration": {
+          "rows": 2000,
+          "sha256": "dbae63b8e70bcf70be0f3da10e909597f4fd97adc8a29a68bf89843479b03483"
+        },
+        "test": {
+          "rows": 2000,
+          "sha256": "0e8b6052df80b8cd6f3c52c8d60b1812f332874e5c2da408fd2c92eb3eb574e1"
+        }
+      },
+      "effective_features": {
+        "window": 1,
+        "statistics": [
+          "last"
+        ],
+        "max_gap_s": null
+      },
+      "fitted_rows": 5745,
+      "normal_calibration_rows": 1955,
+      "metrics": {
+        "rows": 2000,
+        "evaluated_rows": 2000,
+        "abstention_fraction": 0.0,
+        "unknown_label_rows": 0,
+        "label_kind": "synthetic_record",
+        "point_adjustment": false,
+        "precision": 0.10714285714285714,
+        "recall": 0.23076923076923078,
+        "f1": 0.14634146341463414,
+        "confusion_matrix": [
+          [
+            1886,
+            75
+          ],
+          [
+            30,
+            9
+          ]
+        ],
+        "normal_rows": 1961,
+        "fault_rows": 39,
+        "roc_auc": 0.8713437675701827,
+        "average_precision": 0.10060410854544925,
+        "events": 39,
+        "detected_events": 9,
+        "event_recall": 0.23076923076923078,
+        "detection_delay_s_median": null,
+        "normal_exposure_hours": 0.0,
+        "false_alarm_events": 75,
+        "false_alarm_events_per_hour": null,
+        "interpretation": "Event boundaries inherit the declared cycle/report labels; they are not independently observed physical fault onsets."
+      },
+      "status": "executed",
+      "threshold": 2.750419314698859,
+      "elapsed_s": 0.023034800000459654
+    },
+    {
+      "dataset": "ai4i",
+      "detector": "pca",
+      "parameters": {},
+      "recipe": {
+        "partition_unit": "record",
+        "split": "ordered_record_60_20_20",
+        "label_kind": "synthetic_record",
+        "limitation": "synthetic data; record order is not physical elapsed time"
+      },
+      "splits": {
+        "train": {
+          "rows": 6000,
+          "sha256": "04a844947952dc3a24ad8ef518159b15939c234c3a6ef843577ca7bf1fee28e6"
+        },
+        "calibration": {
+          "rows": 2000,
+          "sha256": "dbae63b8e70bcf70be0f3da10e909597f4fd97adc8a29a68bf89843479b03483"
+        },
+        "test": {
+          "rows": 2000,
+          "sha256": "0e8b6052df80b8cd6f3c52c8d60b1812f332874e5c2da408fd2c92eb3eb574e1"
+        }
+      },
+      "effective_features": {
+        "window": 1,
+        "statistics": [
+          "last"
+        ],
+        "max_gap_s": null
+      },
+      "fitted_rows": 5745,
+      "normal_calibration_rows": 1955,
+      "metrics": {
+        "rows": 2000,
+        "evaluated_rows": 2000,
+        "abstention_fraction": 0.0,
+        "unknown_label_rows": 0,
+        "label_kind": "synthetic_record",
+        "point_adjustment": false,
+        "precision": 0.234375,
+        "recall": 0.38461538461538464,
+        "f1": 0.2912621359223301,
+        "confusion_matrix": [
+          [
+            1912,
+            49
+          ],
+          [
+            24,
+            15
+          ]
+        ],
+        "normal_rows": 1961,
+        "fault_rows": 39,
+        "roc_auc": 0.8595169915924633,
+        "average_precision": 0.18829282531134633,
+        "events": 39,
+        "detected_events": 15,
+        "event_recall": 0.38461538461538464,
+        "detection_delay_s_median": null,
+        "normal_exposure_hours": 0.0,
+        "false_alarm_events": 49,
+        "false_alarm_events_per_hour": null,
+        "interpretation": "Event boundaries inherit the declared cycle/report labels; they are not independently observed physical fault onsets."
+      },
+      "status": "executed",
+      "threshold": 5.7672619207579325,
+      "elapsed_s": 0.02439099999901373
+    },
+    {
+      "dataset": "ai4i",
+      "detector": "isolation_forest",
+      "parameters": {
+        "n_estimators": 100,
+        "random_state": 20261025
+      },
+      "recipe": {
+        "partition_unit": "record",
+        "split": "ordered_record_60_20_20",
+        "label_kind": "synthetic_record",
+        "limitation": "synthetic data; record order is not physical elapsed time"
+      },
+      "splits": {
+        "train": {
+          "rows": 6000,
+          "sha256": "04a844947952dc3a24ad8ef518159b15939c234c3a6ef843577ca7bf1fee28e6"
+        },
+        "calibration": {
+          "rows": 2000,
+          "sha256": "dbae63b8e70bcf70be0f3da10e909597f4fd97adc8a29a68bf89843479b03483"
+        },
+        "test": {
+          "rows": 2000,
+          "sha256": "0e8b6052df80b8cd6f3c52c8d60b1812f332874e5c2da408fd2c92eb3eb574e1"
+        }
+      },
+      "effective_features": {
+        "window": 1,
+        "statistics": [
+          "last"
+        ],
+        "max_gap_s": null
+      },
+      "fitted_rows": 5745,
+      "normal_calibration_rows": 1955,
+      "metrics": {
+        "rows": 2000,
+        "evaluated_rows": 2000,
+        "abstention_fraction": 0.0,
+        "unknown_label_rows": 0,
+        "label_kind": "synthetic_record",
+        "point_adjustment": false,
+        "precision": 0.17857142857142858,
+        "recall": 0.38461538461538464,
+        "f1": 0.24390243902439024,
+        "confusion_matrix": [
+          [
+            1892,
+            69
+          ],
+          [
+            24,
+            15
+          ]
+        ],
+        "normal_rows": 1961,
+        "fault_rows": 39,
+        "roc_auc": 0.9085631349782294,
+        "average_precision": 0.15431829451887655,
+        "events": 39,
+        "detected_events": 15,
+        "event_recall": 0.38461538461538464,
+        "detection_delay_s_median": null,
+        "normal_exposure_hours": 0.0,
+        "false_alarm_events": 69,
+        "false_alarm_events_per_hour": null,
+        "interpretation": "Event boundaries inherit the declared cycle/report labels; they are not independently observed physical fault onsets."
+      },
+      "status": "executed",
+      "threshold": 0.550070482682897,
+      "elapsed_s": 0.3342396000007284
+    },
+    {
+      "dataset": "ai4i",
+      "detector": "hbos",
+      "parameters": {},
+      "recipe": {
+        "partition_unit": "record",
+        "split": "ordered_record_60_20_20",
+        "label_kind": "synthetic_record",
+        "limitation": "synthetic data; record order is not physical elapsed time"
+      },
+      "splits": {
+        "train": {
+          "rows": 6000,
+          "sha256": "04a844947952dc3a24ad8ef518159b15939c234c3a6ef843577ca7bf1fee28e6"
+        },
+        "calibration": {
+          "rows": 2000,
+          "sha256": "dbae63b8e70bcf70be0f3da10e909597f4fd97adc8a29a68bf89843479b03483"
+        },
+        "test": {
+          "rows": 2000,
+          "sha256": "0e8b6052df80b8cd6f3c52c8d60b1812f332874e5c2da408fd2c92eb3eb574e1"
+        }
+      },
+      "effective_features": {
+        "window": 1,
+        "statistics": [
+          "last"
+        ],
+        "max_gap_s": null
+      },
+      "fitted_rows": 5745,
+      "normal_calibration_rows": 1955,
+      "metrics": {
+        "rows": 2000,
+        "evaluated_rows": 2000,
+        "abstention_fraction": 0.0,
+        "unknown_label_rows": 0,
+        "label_kind": "synthetic_record",
+        "point_adjustment": false,
+        "precision": 0.15,
+        "recall": 0.15384615384615385,
+        "f1": 0.1518987341772152,
+        "confusion_matrix": [
+          [
+            1927,
+            34
+          ],
+          [
+            33,
+            6
+          ]
+        ],
+        "normal_rows": 1961,
+        "fault_rows": 39,
+        "roc_auc": 0.8513775023208985,
+        "average_precision": 0.10353501640845403,
+        "events": 39,
+        "detected_events": 6,
+        "event_recall": 0.15384615384615385,
+        "detection_delay_s_median": null,
+        "normal_exposure_hours": 0.0,
+        "false_alarm_events": 34,
+        "false_alarm_events_per_hour": null,
+        "interpretation": "Event boundaries inherit the declared cycle/report labels; they are not independently observed physical fault onsets."
+      },
+      "status": "executed",
+      "threshold": 9.951730167240658,
+      "elapsed_s": 0.03797190000113915
+    },
+    {
+      "dataset": "ai4i",
+      "detector": "ecod",
+      "parameters": {},
+      "recipe": {
+        "partition_unit": "record",
+        "split": "ordered_record_60_20_20",
+        "label_kind": "synthetic_record",
+        "limitation": "synthetic data; record order is not physical elapsed time"
+      },
+      "splits": {
+        "train": {
+          "rows": 6000,
+          "sha256": "04a844947952dc3a24ad8ef518159b15939c234c3a6ef843577ca7bf1fee28e6"
+        },
+        "calibration": {
+          "rows": 2000,
+          "sha256": "dbae63b8e70bcf70be0f3da10e909597f4fd97adc8a29a68bf89843479b03483"
+        },
+        "test": {
+          "rows": 2000,
+          "sha256": "0e8b6052df80b8cd6f3c52c8d60b1812f332874e5c2da408fd2c92eb3eb574e1"
+        }
+      },
+      "effective_features": {
+        "window": 1,
+        "statistics": [
+          "last"
+        ],
+        "max_gap_s": null
+      },
+      "fitted_rows": 5745,
+      "normal_calibration_rows": 1955,
+      "metrics": {
+        "rows": 2000,
+        "evaluated_rows": 2000,
+        "abstention_fraction": 0.0,
+        "unknown_label_rows": 0,
+        "label_kind": "synthetic_record",
+        "point_adjustment": false,
+        "precision": 0.16535433070866143,
+        "recall": 0.5384615384615384,
+        "f1": 0.25301204819277107,
+        "confusion_matrix": [
+          [
+            1855,
+            106
+          ],
+          [
+            18,
+            21
+          ]
+        ],
+        "normal_rows": 1961,
+        "fault_rows": 39,
+        "roc_auc": 0.9270649459328706,
+        "average_precision": 0.26936713793741957,
+        "events": 39,
+        "detected_events": 21,
+        "event_recall": 0.5384615384615384,
+        "detection_delay_s_median": null,
+        "normal_exposure_hours": 0.0,
+        "false_alarm_events": 106,
+        "false_alarm_events_per_hour": null,
+        "interpretation": "Event boundaries inherit the declared cycle/report labels; they are not independently observed physical fault onsets."
+      },
+      "status": "executed",
+      "threshold": 11.463357355915754,
+      "elapsed_s": 49.67604480000227
+    },
+    {
+      "dataset": "ai4i",
+      "detector": "copod",
+      "parameters": {},
+      "recipe": {
+        "partition_unit": "record",
+        "split": "ordered_record_60_20_20",
+        "label_kind": "synthetic_record",
+        "limitation": "synthetic data; record order is not physical elapsed time"
+      },
+      "splits": {
+        "train": {
+          "rows": 6000,
+          "sha256": "04a844947952dc3a24ad8ef518159b15939c234c3a6ef843577ca7bf1fee28e6"
+        },
+        "calibration": {
+          "rows": 2000,
+          "sha256": "dbae63b8e70bcf70be0f3da10e909597f4fd97adc8a29a68bf89843479b03483"
+        },
+        "test": {
+          "rows": 2000,
+          "sha256": "0e8b6052df80b8cd6f3c52c8d60b1812f332874e5c2da408fd2c92eb3eb574e1"
+        }
+      },
+      "effective_features": {
+        "window": 1,
+        "statistics": [
+          "last"
+        ],
+        "max_gap_s": null
+      },
+      "fitted_rows": 5745,
+      "normal_calibration_rows": 1955,
+      "metrics": {
+        "rows": 2000,
+        "evaluated_rows": 2000,
+        "abstention_fraction": 0.0,
+        "unknown_label_rows": 0,
+        "label_kind": "synthetic_record",
+        "point_adjustment": false,
+        "precision": 0.13333333333333333,
+        "recall": 0.41025641025641024,
+        "f1": 0.20125786163522014,
+        "confusion_matrix": [
+          [
+            1857,
+            104
+          ],
+          [
+            23,
+            16
+          ]
+        ],
+        "normal_rows": 1961,
+        "fault_rows": 39,
+        "roc_auc": 0.9118450816564023,
+        "average_precision": 0.14937800442301258,
+        "events": 39,
+        "detected_events": 16,
+        "event_recall": 0.41025641025641024,
+        "detection_delay_s_median": null,
+        "normal_exposure_hours": 0.0,
+        "false_alarm_events": 104,
+        "false_alarm_events_per_hour": null,
+        "interpretation": "Event boundaries inherit the declared cycle/report labels; they are not independently observed physical fault onsets."
+      },
+      "status": "executed",
+      "threshold": 9.541606245313368,
+      "elapsed_s": 71.22123880000072
+    },
+    {
+      "dataset": "ai4i",
+      "detector": "random_forest",
+      "parameters": {
+        "random_state": 20261025
+      },
+      "recipe": {
+        "partition_unit": "record",
+        "split": "ordered_record_60_20_20",
+        "label_kind": "synthetic_record",
+        "limitation": "synthetic data; record order is not physical elapsed time"
+      },
+      "splits": {
+        "train": {
+          "rows": 6000,
+          "sha256": "04a844947952dc3a24ad8ef518159b15939c234c3a6ef843577ca7bf1fee28e6"
+        },
+        "calibration": {
+          "rows": 2000,
+          "sha256": "dbae63b8e70bcf70be0f3da10e909597f4fd97adc8a29a68bf89843479b03483"
+        },
+        "test": {
+          "rows": 2000,
+          "sha256": "0e8b6052df80b8cd6f3c52c8d60b1812f332874e5c2da408fd2c92eb3eb574e1"
+        }
+      },
+      "effective_features": {
+        "window": 1,
+        "statistics": [
+          "last"
+        ],
+        "max_gap_s": null
+      },
+      "fitted_rows": 6000,
+      "normal_calibration_rows": 1955,
+      "metrics": {
+        "rows": 2000,
+        "evaluated_rows": 2000,
+        "abstention_fraction": 0.0,
+        "unknown_label_rows": 0,
+        "label_kind": "synthetic_record",
+        "point_adjustment": false,
+        "precision": 0.2830188679245283,
+        "recall": 0.7692307692307693,
+        "f1": 0.41379310344827586,
+        "confusion_matrix": [
+          [
+            1885,
+            76
+          ],
+          [
+            9,
+            30
+          ]
+        ],
+        "normal_rows": 1961,
+        "fault_rows": 39,
+        "roc_auc": 0.9466193334117863,
+        "average_precision": 0.6066792129910972,
+        "events": 39,
+        "detected_events": 30,
+        "event_recall": 0.7692307692307693,
+        "detection_delay_s_median": null,
+        "normal_exposure_hours": 0.0,
+        "false_alarm_events": 76,
+        "false_alarm_events_per_hour": null,
+        "interpretation": "Event boundaries inherit the declared cycle/report labels; they are not independently observed physical fault onsets."
+      },
+      "status": "executed",
+      "threshold": 0.13,
+      "elapsed_s": 1.2187888999978895
+    },
+    {
+      "dataset": "metropt3",
+      "detector": "robust_z",
+      "parameters": {},
+      "recipe": {
+        "partition_unit": "time",
+        "split": "February_fit_March_calibration_April_onward_test",
+        "label_kind": "maintenance_report_interval",
+        "limitation": "absence of a report is only a proxy normal label; interval starts are not precise fault onsets; stride=60"
+      },
+      "splits": {
+        "train": {
+          "rows": 3581,
+          "sha256": "0be3436b32e58d321f51ab3849b979f42a69fa1e6bf6d11affa713b9c42598a1"
+        },
+        "calibration": {
+          "rows": 3841,
+          "sha256": "526e5991e4d814cb1138351210940c822caf7ebd35379a229e5aa5cfa74ef790"
+        },
+        "test": {
+          "rows": 17861,
+          "sha256": "5fbcfad8fbca37d3433f1cdbb4a4bef2828eccb28f25fd60d4c60c39f9e2d407"
+        }
+      },
+      "effective_features": {
+        "window": 4,
+        "statistics": [
+          "mean",
+          "std"
+        ],
+        "max_gap_s": 1800
+      },
+      "fitted_rows": 3581,
+      "normal_calibration_rows": 3841,
+      "metrics": {
+        "rows": 17861,
+        "evaluated_rows": 17449,
+        "abstention_fraction": 0.023067017524214806,
+        "unknown_label_rows": 0,
+        "label_kind": "maintenance_report_interval",
+        "point_adjustment": false,
+        "precision": 0.07724137931034483,
+        "recall": 0.11359026369168357,
+        "f1": 0.09195402298850575,
+        "confusion_matrix": [
+          [
+            16287,
+            669
+          ],
+          [
+            437,
+            56
+          ]
+        ],
+        "normal_rows": 16956,
+        "fault_rows": 493,
+        "roc_auc": 0.8283267586264317,
+        "average_precision": 0.07882336123862109,
+        "events": 6,
+        "detected_events": 4,
+        "event_recall": 0.6666666666666666,
+        "detection_delay_s_median": 0.0,
+        "normal_exposure_hours": 2818.9355555555558,
+        "false_alarm_events": 296,
+        "false_alarm_events_per_hour": 0.10500417415241844,
+        "interpretation": "Event boundaries inherit the declared cycle/report labels; they are not independently observed physical fault onsets."
+      },
+      "status": "executed",
+      "threshold": 4064.161897750507,
+      "elapsed_s": 2.8635381999993115
+    },
+    {
+      "dataset": "metropt3",
+      "detector": "pca",
+      "parameters": {},
+      "recipe": {
+        "partition_unit": "time",
+        "split": "February_fit_March_calibration_April_onward_test",
+        "label_kind": "maintenance_report_interval",
+        "limitation": "absence of a report is only a proxy normal label; interval starts are not precise fault onsets; stride=60"
+      },
+      "splits": {
+        "train": {
+          "rows": 3581,
+          "sha256": "0be3436b32e58d321f51ab3849b979f42a69fa1e6bf6d11affa713b9c42598a1"
+        },
+        "calibration": {
+          "rows": 3841,
+          "sha256": "526e5991e4d814cb1138351210940c822caf7ebd35379a229e5aa5cfa74ef790"
+        },
+        "test": {
+          "rows": 17861,
+          "sha256": "5fbcfad8fbca37d3433f1cdbb4a4bef2828eccb28f25fd60d4c60c39f9e2d407"
+        }
+      },
+      "effective_features": {
+        "window": 4,
+        "statistics": [
+          "mean",
+          "std"
+        ],
+        "max_gap_s": 1800
+      },
+      "fitted_rows": 3581,
+      "normal_calibration_rows": 3841,
+      "metrics": {
+        "rows": 17861,
+        "evaluated_rows": 17449,
+        "abstention_fraction": 0.023067017524214806,
+        "unknown_label_rows": 0,
+        "label_kind": "maintenance_report_interval",
+        "point_adjustment": false,
+        "precision": 0.6047120418848168,
+        "recall": 0.9371196754563894,
+        "f1": 0.7350835322195705,
+        "confusion_matrix": [
+          [
+            16654,
+            302
+          ],
+          [
+            31,
+            462
+          ]
+        ],
+        "normal_rows": 16956,
+        "fault_rows": 493,
+        "roc_auc": 0.9901203544599625,
+        "average_precision": 0.5836622968438925,
+        "events": 6,
+        "detected_events": 5,
+        "event_recall": 0.8333333333333334,
+        "detection_delay_s_median": 1784.0,
+        "normal_exposure_hours": 2818.9355555555558,
+        "false_alarm_events": 12,
+        "false_alarm_events_per_hour": 0.004256925979152099,
+        "interpretation": "Event boundaries inherit the declared cycle/report labels; they are not independently observed physical fault onsets."
+      },
+      "status": "executed",
+      "threshold": 472.2342801868213,
+      "elapsed_s": 2.9196198000026925
+    },
+    {
+      "dataset": "metropt3",
+      "detector": "isolation_forest",
+      "parameters": {
+        "n_estimators": 100,
+        "random_state": 20261025
+      },
+      "recipe": {
+        "partition_unit": "time",
+        "split": "February_fit_March_calibration_April_onward_test",
+        "label_kind": "maintenance_report_interval",
+        "limitation": "absence of a report is only a proxy normal label; interval starts are not precise fault onsets; stride=60"
+      },
+      "splits": {
+        "train": {
+          "rows": 3581,
+          "sha256": "0be3436b32e58d321f51ab3849b979f42a69fa1e6bf6d11affa713b9c42598a1"
+        },
+        "calibration": {
+          "rows": 3841,
+          "sha256": "526e5991e4d814cb1138351210940c822caf7ebd35379a229e5aa5cfa74ef790"
+        },
+        "test": {
+          "rows": 17861,
+          "sha256": "5fbcfad8fbca37d3433f1cdbb4a4bef2828eccb28f25fd60d4c60c39f9e2d407"
+        }
+      },
+      "effective_features": {
+        "window": 4,
+        "statistics": [
+          "mean",
+          "std"
+        ],
+        "max_gap_s": 1800
+      },
+      "fitted_rows": 3581,
+      "normal_calibration_rows": 3841,
+      "metrics": {
+        "rows": 17861,
+        "evaluated_rows": 17449,
+        "abstention_fraction": 0.023067017524214806,
+        "unknown_label_rows": 0,
+        "label_kind": "maintenance_report_interval",
+        "point_adjustment": false,
+        "precision": 0.48,
+        "recall": 0.7302231237322515,
+        "f1": 0.5792437650844731,
+        "confusion_matrix": [
+          [
+            16566,
+            390
+          ],
+          [
+            133,
+            360
+          ]
+        ],
+        "normal_rows": 16956,
+        "fault_rows": 493,
+        "roc_auc": 0.9862123156605785,
+        "average_precision": 0.5646865019744289,
+        "events": 6,
+        "detected_events": 6,
+        "event_recall": 1.0,
+        "detection_delay_s_median": 1694.0,
+        "normal_exposure_hours": 2818.9355555555558,
+        "false_alarm_events": 74,
+        "false_alarm_events_per_hour": 0.02625104353810461,
+        "interpretation": "Event boundaries inherit the declared cycle/report labels; they are not independently observed physical fault onsets."
+      },
+      "status": "executed",
+      "threshold": 0.7160890506802148,
+      "elapsed_s": 3.6311935000012454
+    },
+    {
+      "dataset": "metropt3",
+      "detector": "hbos",
+      "parameters": {},
+      "recipe": {
+        "partition_unit": "time",
+        "split": "February_fit_March_calibration_April_onward_test",
+        "label_kind": "maintenance_report_interval",
+        "limitation": "absence of a report is only a proxy normal label; interval starts are not precise fault onsets; stride=60"
+      },
+      "splits": {
+        "train": {
+          "rows": 3581,
+          "sha256": "0be3436b32e58d321f51ab3849b979f42a69fa1e6bf6d11affa713b9c42598a1"
+        },
+        "calibration": {
+          "rows": 3841,
+          "sha256": "526e5991e4d814cb1138351210940c822caf7ebd35379a229e5aa5cfa74ef790"
+        },
+        "test": {
+          "rows": 17861,
+          "sha256": "5fbcfad8fbca37d3433f1cdbb4a4bef2828eccb28f25fd60d4c60c39f9e2d407"
+        }
+      },
+      "effective_features": {
+        "window": 4,
+        "statistics": [
+          "mean",
+          "std"
+        ],
+        "max_gap_s": 1800
+      },
+      "fitted_rows": 3581,
+      "normal_calibration_rows": 3841,
+      "metrics": {
+        "rows": 17861,
+        "evaluated_rows": 17449,
+        "abstention_fraction": 0.023067017524214806,
+        "unknown_label_rows": 0,
+        "label_kind": "maintenance_report_interval",
+        "point_adjustment": false,
+        "precision": 0.1498028909329829,
+        "recall": 0.23123732251521298,
+        "f1": 0.18181818181818182,
+        "confusion_matrix": [
+          [
+            16309,
+            647
+          ],
+          [
+            379,
+            114
+          ]
+        ],
+        "normal_rows": 16956,
+        "fault_rows": 493,
+        "roc_auc": 0.9398882658708114,
+        "average_precision": 0.3023748652422079,
+        "events": 6,
+        "detected_events": 6,
+        "event_recall": 1.0,
+        "detection_delay_s_median": 1397.0,
+        "normal_exposure_hours": 2818.9355555555558,
+        "false_alarm_events": 341,
+        "false_alarm_events_per_hour": 0.12096764657423881,
+        "interpretation": "Event boundaries inherit the declared cycle/report labels; they are not independently observed physical fault onsets."
+      },
+      "status": "executed",
+      "threshold": 32.93963939859112,
+      "elapsed_s": 2.919765999999072
+    }
+  ],
+  "campaign_status": "interrupted_for_reference_budget_revision",
+  "reason": "Full-reference per-query empirical adapters exceeded the intended exploratory CPU budget; completed partial runs are preserved. A new campaign caps only ECOD/COPOD normal fitting references at deterministic 512 rows."
+}

@@ -1,0 +1,44 @@
+{
+  "schema": "process-monitoring.integration-contracts.v1",
+  "checks": [
+    {
+      "integration": "PRISM",
+      "status": "passed",
+      "details": {
+        "version": "0.6.8",
+        "checks": [
+          "Frame validation",
+          "TagMapping validation",
+          "TelemetryNormalizer SI parity"
+        ],
+        "live_service_called": false
+      }
+    },
+    {
+      "integration": "lh2dt_models",
+      "status": "passed",
+      "details": {
+        "version": "0.1.2",
+        "source_commit": "b2f276333c1b1793c39f25763703d196d36742ec",
+        "checks": [
+          "actual ObservationTable",
+          "missing mask preserved"
+        ],
+        "physical_simulation_validated": false
+      }
+    },
+    {
+      "integration": "SAGA-PY",
+      "status": "passed",
+      "details": {
+        "source_commit": "6eb94e00b146e18392e535d227f0c3e5ce1aca10",
+        "source_sha256": "4e88b0065b1b5c23c59cd5b0edba283f4a3595d720dc62ee7386b3db4b9a4534",
+        "checks": [
+          "DigitalTwinHazopRequest",
+          "DigitalTwinSensorAssistantRequest"
+        ],
+        "live_llm_called": false
+      }
+    }
+  ]
+}

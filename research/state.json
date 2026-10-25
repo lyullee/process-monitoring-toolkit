@@ -1,0 +1,45 @@
+{
+  "schema": "process-monitoring.research-state.v1",
+  "date_kst": "2026-10-25",
+  "release": "0.1.0",
+  "status": "research_implementation_and_release_preparation_complete",
+  "milestones": {
+    "data": "complete",
+    "contracts": "complete",
+    "detectors": "complete",
+    "integration": "complete",
+    "validation": "complete",
+    "documentation": "complete",
+    "release": "complete"
+  },
+  "evidence": {
+    "archives_acquired": 6,
+    "compressed_data_bytes": 298600537,
+    "detector_configurations": 72,
+    "training_regimes": {
+      "none": 2,
+      "normal": 62,
+      "labeled": 8
+    },
+    "tests": {
+      "tests": 117,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "final_benchmark_runs": 31,
+    "source_sha256": "78349930f21c5cf3707c03a09dfcb50590c487f64be1f4309f6513a1eb2efe75",
+    "software_checks": "research/verification_summary.json",
+    "external_contracts": "research/integration_contracts.json",
+    "release_audit": "research/release_audit.json",
+    "delivery_matrix": "research/acceptance_matrix.json"
+  },
+  "next_actions": [
+    "Validate native-resolution compressor onset labels and operating modes on an untouched period",
+    "Obtain more fully nominal hydraulic experiments before low-tail calibration",
+    "Run declared-budget model selection and independent asset/site confirmation",
+    "Qualify actual physical residual assumptions, solver coupling, latency and memory",
+    "Review and publish the source with the separate audit sidecar when the owner chooses; run remote CI after publication"
+  ],
+  "claim_boundary": "Research implementation and source-only packaging verified locally. No plant efficacy, legal guarantee, remote publication, remote CI or cross-platform qualification is claimed. Raw data remains in ignored local caches; reacquire it from recorded official URLs."
+}

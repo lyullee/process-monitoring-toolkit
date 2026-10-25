@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="330" viewBox="0 0 1400 330" role="img" aria-labelledby="title desc">
+<title id="title">Process Monitoring Toolkit</title><desc id="desc">Process signals move through contracts, modular detectors and independent calibration to auditable evidence.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1220"/><stop offset="1" stop-color="#123b46"/></linearGradient><linearGradient id="line"><stop stop-color="#38bdf8"/><stop offset="1" stop-color="#5eead4"/></linearGradient></defs>
+<rect width="1400" height="330" rx="22" fill="url(#bg)"/>
+<path d="M45 215H100L115 180L132 248L150 155L168 220H210L227 199L246 218H290" fill="none" stroke="url(#line)" stroke-width="4" stroke-linejoin="round"/>
+<g font-family="Arial,Helvetica,sans-serif"><text x="48" y="68" fill="#5eead4" font-size="16" letter-spacing="3">PROCESS SIGNALS · PHYSICS · REPRODUCIBLE RESEARCH</text><text x="48" y="123" fill="#f8fafc" font-size="40" font-weight="700">From measurements to monitoring evidence</text><text x="48" y="292" fill="#a5b8ca" font-size="17">Explicit clocks and units. Causal decisions. Inspectable assumptions.</text>
+<g fill="#142d3a" stroke="#376073"><rect x="330" y="166" width="220" height="85" rx="14"/><rect x="600" y="166" width="220" height="85" rx="14"/><rect x="870" y="166" width="220" height="85" rx="14"/><rect x="1140" y="166" width="210" height="85" rx="14"/></g>
+<g fill="#e2e8f0" font-size="21" text-anchor="middle" font-weight="700"><text x="440" y="200">Signal contracts</text><text x="710" y="200">Modular models</text><text x="980" y="200">Calibration</text><text x="1245" y="200">Audit trail</text></g>
+<g fill="#93b8c6" font-size="15" text-anchor="middle"><text x="440" y="229">time · quality · modes</text><text x="710" y="229">rules · ML · sequences</text><text x="980" y="229">separate normal reference</text><text x="1245" y="229">scores · tests · provenance</text></g>
+<g fill="none" stroke="#5eead4" stroke-width="2"><path d="M292 208H320m-8-6 8 6-8 6M560 208H590m-8-6 8 6-8 6M830 208H860m-8-6 8 6-8 6M1100 208H1130m-8-6 8 6-8 6"/></g></g></svg>

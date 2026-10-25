@@ -1,0 +1,14 @@
+{
+  "schema": "process-monitoring.benchmark-change-review.v1",
+  "benchmark_source_sha256": "dfc6539473a0ca6fea21610eecd8bcf6b81dc01b4cb1bd79bc7a63e8365b1ec5",
+  "verified_source_sha256": "78349930f21c5cf3707c03a09dfcb50590c487f64be1f4309f6513a1eb2efe75",
+  "changed_source_files": [
+    "src/process_monitoring/features.py",
+    "src/process_monitoring/pipeline.py",
+    "src/process_monitoring/streaming.py"
+  ],
+  "disposition": "unaffected_cases_no_rerun",
+  "scope": "All six benchmark loaders construct batches without modes. New batch checks are conditional on a supplied modes vector. StreamingMonitor is not used in these benchmark cases. Models, values, splits, features for mode-free inputs, thresholds and evaluation are unchanged.",
+  "verification": "116 passing tests including explicit mode-boundary and strict streaming-mask regression cases.",
+  "limitation": "This review applies only to these exact source hashes and these mode-free benchmark recipes. Any affected scientific change requires a new run."
+}

@@ -1,0 +1,7 @@
+{
+  "schema": "process-monitoring.monitor.v1",
+  "detector": "robust_z",
+  "parameters": {"aggregation": "max", "scale_floor": 0.000001},
+  "features": {"window": 12, "statistics": ["mean", "std", "slope"], "max_gap_s": 2},
+  "normalize": false
+}

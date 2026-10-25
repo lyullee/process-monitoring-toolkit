@@ -1,0 +1,24 @@
+{
+  "python_version": "3.12.14",
+  "python_implementation": "CPython",
+  "system": "Windows",
+  "machine": "AMD64",
+  "packages": {
+    "process-monitoring-toolkit": "0.1.0",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "pandas": "3.1.0",
+    "scikit-learn": "1.9.1",
+    "CoolProp": "8.0.0",
+    "statsmodels": "0.15.0",
+    "pyod": "3.6.7",
+    "combo": "0.1.3",
+    "torch": "2.14.1+cpu",
+    "stumpy": "1.14.1",
+    "scikit-image": "0.26.0",
+    "pytest": "9.1.1",
+    "ruff": "0.17.2",
+    "pydantic": "2.14.1",
+    "xgboost": "3.4.1"
+  }
+}

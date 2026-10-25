@@ -1,0 +1,103 @@
+{
+  "schema": "process-monitoring.dataset-catalog.v1",
+  "datasets": [
+    {
+      "id": "hydraulic",
+      "title": "Condition monitoring of hydraulic systems",
+      "creators": [
+        "Nikolai Helwig",
+        "Eliseo Pignanelli",
+        "Andreas Schtze"
+      ],
+      "doi": "10.24432/C5CW21",
+      "source": "https://archive.ics.uci.edu/dataset/447/condition+monitoring+of+hydraulic+systems",
+      "download_url": "https://archive.ics.uci.edu/static/public/447/condition+monitoring+of+hydraulic+systems.zip",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "sha256": "24128aad2ee45eea7e6b63ebbd9992cdf25d0483a2cebefbfc13bc69079af1f2",
+      "bytes": 76601704,
+      "retrieved_at_utc": "2026-10-25T07:53:48.393226+00:00",
+      "raw_data_in_code_release": false
+    },
+    {
+      "id": "metropt3",
+      "title": "MetroPT-3 Dataset",
+      "creators": [
+        "Narjes Davari",
+        "Bruno Veloso",
+        "Rita Ribeiro  ",
+        "Joao Gama"
+      ],
+      "doi": "10.24432/C5VW3R",
+      "source": "https://archive.ics.uci.edu/dataset/791/metropt+3+dataset",
+      "download_url": "https://archive.ics.uci.edu/static/public/791/metropt+3+dataset.zip",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "sha256": "aab991a970e58210de853bb8078ce0e63abb4d9412fdc5c79792dae3d8e1721a",
+      "bytes": 218381995,
+      "retrieved_at_utc": "2026-10-25T07:53:48.394966+00:00",
+      "raw_data_in_code_release": false
+    },
+    {
+      "id": "gas_turbine",
+      "title": "Gas Turbine CO and NOx Emission Data Set",
+      "creators": [],
+      "doi": "10.24432/C5WC95",
+      "source": "https://archive.ics.uci.edu/dataset/551/gas+turbine+co+and+nox+emission+data+set",
+      "download_url": "https://archive.ics.uci.edu/static/public/551/gas+turbine+co+and+nox+emission+data+set.zip",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "sha256": "55fdb1acc25f05bd9c77aac285c424e9154ffb0dbf1bbadb56b69a1142231295",
+      "bytes": 1090294,
+      "retrieved_at_utc": "2026-10-25T07:53:48.394966+00:00",
+      "raw_data_in_code_release": false
+    },
+    {
+      "id": "water_treatment",
+      "title": "Water Treatment Plant",
+      "creators": [
+        "Manel Poch"
+      ],
+      "doi": "10.24432/C5FS4C",
+      "source": "https://archive.ics.uci.edu/dataset/106/water+treatment+plant",
+      "download_url": "https://archive.ics.uci.edu/static/public/106/water+treatment+plant.zip",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "sha256": "44e8cc2b294ce8d2d2c7c6a9bbb33dde463591c47add23f85e83ae67a94a0f31",
+      "bytes": 39385,
+      "retrieved_at_utc": "2026-10-25T07:53:51.752806+00:00",
+      "raw_data_in_code_release": false
+    },
+    {
+      "id": "ai4i",
+      "title": "AI4I 2020 Predictive Maintenance Dataset",
+      "creators": [],
+      "doi": "10.24432/C5HS5C",
+      "source": "https://archive.ics.uci.edu/dataset/601/ai4i+2020+predictive+maintenance+dataset",
+      "download_url": "https://archive.ics.uci.edu/static/public/601/ai4i+2020+predictive+maintenance+dataset.zip",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "sha256": "f601f14294bcf190f9d720676b7f0aea46a26cde9ab8ebc7b4f8174d9d26b252",
+      "bytes": 522170,
+      "retrieved_at_utc": "2026-10-25T07:53:53.830046+00:00",
+      "raw_data_in_code_release": false
+    },
+    {
+      "id": "secom",
+      "title": "SECOM",
+      "creators": [
+        "Michael McCann",
+        "Adrian Johnston"
+      ],
+      "doi": "10.24432/C54305",
+      "source": "https://archive.ics.uci.edu/dataset/179/secom",
+      "download_url": "https://archive.ics.uci.edu/static/public/179/secom.zip",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "sha256": "eea568baf3c2229096d7d294cf0b096b5502bd96d92c0b80a65b84714059be8e",
+      "bytes": 1964989,
+      "retrieved_at_utc": "2026-10-25T07:53:56.804010+00:00",
+      "raw_data_in_code_release": false
+    }
+  ]
+}
