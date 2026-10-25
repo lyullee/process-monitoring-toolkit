@@ -73,7 +73,7 @@ def main():
                 dest = notices / (
                     re.sub(r"[^a-z0-9_-]", "_", name.casefold()) + f"_{index:02d}.txt"
                 )
-                dest.write_text(content, encoding="utf-8")
+                dest.write_text(content, encoding="utf-8", newline="\n")
                 record["retained_license_files"].append(
                     {
                         "path": dest.relative_to(ROOT).as_posix(),

@@ -40,8 +40,8 @@
   "archives": [
     {
       "file": "process_monitoring_toolkit-0.1.0-py3-none-any.whl",
-      "bytes": 326530,
-      "sha256": "2150705afac3b98fa9c1dbc8704de24797f4d0545629ef6e4b5e33620f96729c",
+      "bytes": 323929,
+      "sha256": "34b758a27573b26f82f4d52b77b03633d28557694fe577fd1f82287bc7a439c6",
       "members": [
         "process_monitoring/__init__.py",
         "process_monitoring/adapters.py",
@@ -226,8 +226,8 @@
     },
     {
       "file": "process_monitoring_toolkit-0.1.0.tar.gz",
-      "bytes": 311841,
-      "sha256": "f7ccb693d5e5024a75cf81c2e253c91b7e240b81eb2677941b8c8845db1a7774",
+      "bytes": 310999,
+      "sha256": "0300a960d5bc086fcaebfec65cdc718a725b10167a4ad7321d7abcb5b9f90ad7",
       "members": [
         "process_monitoring_toolkit-0.1.0/.gitattributes",
         "process_monitoring_toolkit-0.1.0/.github/workflows/verify.yml",
@@ -280,6 +280,7 @@
         "process_monitoring_toolkit-0.1.0/scripts/build_release.py",
         "process_monitoring_toolkit-0.1.0/scripts/check_documentation.py",
         "process_monitoring_toolkit-0.1.0/scripts/check_external_contracts.py",
+        "process_monitoring_toolkit-0.1.0/scripts/check_publication.py",
         "process_monitoring_toolkit-0.1.0/scripts/inventory_environment.py",
         "process_monitoring_toolkit-0.1.0/scripts/run_verification.py",
         "process_monitoring_toolkit-0.1.0/scripts/summarize_research.py",
@@ -476,8 +477,8 @@
     },
     {
       "file": "process-monitoring-toolkit-0.1.0-source.zip",
-      "bytes": 482834,
-      "sha256": "083bc6eaa0db311a6739feb2dbd140095e3115f685d859eea0d5cf9b122b16d7",
+      "bytes": 481134,
+      "sha256": "772a26db91f7b2667510991883efbea80f164de9e1984fe309df5a4452b64a77",
       "members": [
         ".gitattributes",
         ".gitignore",
@@ -529,6 +530,7 @@
         "scripts/build_release.py",
         "scripts/check_documentation.py",
         "scripts/check_external_contracts.py",
+        "scripts/check_publication.py",
         "scripts/inventory_environment.py",
         "scripts/run_verification.py",
         "scripts/summarize_research.py",

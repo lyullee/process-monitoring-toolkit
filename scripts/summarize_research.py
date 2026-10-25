@@ -55,7 +55,7 @@ def main():
         "See [the user guide](USER_GUIDE.md), [API](API.md), [method definitions](METHODS.md), and [developer extensions](DEVELOPER_HANDBOOK.md). Successful execution is distinct from useful plant-specific discrimination.",
     ]
     (ROOT / "docs/MODULE_CATALOG.md").write_text(
-        "\n".join(lines) + "\n", encoding="utf-8"
+        "\n".join(lines) + "\n", encoding="utf-8", newline="\n"
     )
 
     evidence = json.loads((ROOT / "research/benchmarks/results.json").read_text())
@@ -107,7 +107,7 @@ def main():
         "See [verification and metric definitions](VALIDATION.md), [dataset findings](DATA.md), [methods](METHODS.md), and [research continuation](RESEARCH_HANDOFF.md).",
     ]
     (ROOT / "docs/BENCHMARK_RESULTS.md").write_text(
-        "\n".join(lines) + "\n", encoding="utf-8"
+        "\n".join(lines) + "\n", encoding="utf-8", newline="\n"
     )
     print(
         json.dumps(

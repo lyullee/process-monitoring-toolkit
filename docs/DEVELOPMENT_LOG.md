@@ -38,6 +38,8 @@ The optional station HAZOP URL and the current SAGA route do not match in the re
 
 ## Reproducibility and public distribution
 
+Git publication review identified a cross-platform record issue: Windows-generated documentation and retained notices could have CRLF bytes while Git stored canonical LF bytes. The source files already used LF, so executable fingerprints were unaffected. Text checkout rules now retain LF, notice inventories hash their LF-encoded outputs, and documentation/report generation uses LF. The final publication check compares recorded document and notice hashes against actual Git blobs, as well as checking remote commit identity. License wording is unchanged by newline normalization.
+
 ### Documentation expansion for public research handoff
 
 The initial short introduction was expanded into an English repository landing page with a project-authored SVG overview, capability and learning-regime tables, an executable synthetic example, installation extras, integration boundaries and a contextualized result excerpt. The English user guide now follows the application lifecycle rather than listing function names alone.

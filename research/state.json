@@ -39,7 +39,23 @@
     "Obtain more fully nominal hydraulic experiments before low-tail calibration",
     "Run declared-budget model selection and independent asset/site confirmation",
     "Qualify actual physical residual assumptions, solver coupling, latency and memory",
-    "Review and publish the source with the separate audit sidecar when the owner chooses; run remote CI after publication"
+    "Review hosted CI and the publication hash audit before each subsequent release"
   ],
-  "claim_boundary": "Research implementation and source-only packaging verified locally. No plant efficacy, legal guarantee, remote publication, remote CI or cross-platform qualification is claimed. Raw data remains in ignored local caches; reacquire it from recorded official URLs."
+  "claim_boundary": "Research implementation and source-only packaging verified on Windows; initial hosted Ubuntu core Python 3.11/3.12 and optional-model checks passed. No plant efficacy, legal guarantee or qualification of other deployment targets is claimed. Raw data remains in ignored caches and must be reacquired from recorded official URLs.",
+  "publication": {
+    "repository": "https://github.com/lyullee/process-monitoring-toolkit",
+    "visibility": "public",
+    "transport": "Git HTTPS with GitHub CLI credential helper",
+    "initial_commit": "a84f0acb2035f43cda761f604e622893d3f11311",
+    "initial_hosted_ci": {
+      "url": "https://github.com/lyullee/process-monitoring-toolkit/actions/runs/40202680105",
+      "conclusion": "success",
+      "jobs": [
+        "core (3.11)",
+        "core (3.12)",
+        "optional-models"
+      ]
+    },
+    "credential_material_in_repository": false
+  }
 }
