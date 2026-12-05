@@ -17,6 +17,14 @@
 
 </div>
 
+<!-- readme-navigation:start -->
+**On this page**
+
+- **Scope** · [What this project does](#what-this-project-does) · [How the components fit together](#how-the-components-fit-together)
+- **Getting started** · [Choose a starting point](#choose-a-starting-point) · [Quick start](#quick-start)
+- **Evidence and limitations** · [Data and measured results](#data-and-measured-results) · [Reproduce the evidence](#reproduce-the-evidence) · [Scope, contribution and reuse](#scope-contribution-and-reuse)
+<!-- readme-navigation:end -->
+
 ## What this project does
 
 Process Monitoring Toolkit is a modular Python research framework for monitoring pressure, temperature, flow, vibration, electrical and other process signals. It brings engineering rules, statistical references, classical machine learning, temporal neural models and thermodynamic residuals behind a common signal contract.
